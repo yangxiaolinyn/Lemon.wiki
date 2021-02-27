@@ -7,6 +7,8 @@
 
 
 ### **Welcome to the Public available Monte Carlo Radiative Transfer (MCRT) Fortran code Lemon wiki!**
+***
 
-To download the code, please visit the website: https://github.com/yangxiaolinyn/Lemon2.
- 
+
+# 1. Introduction
+This Lemon aims to solve the radiative transfer (**RT**) processes that contain scattering. These processes are described by differentio-integral equations with given initial or boundary conditions. So equally, Lemon aims to solve differentio-integral equations, which can be converted into the second kind integral equations of Fredholm.   
